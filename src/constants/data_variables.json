@@ -182,7 +182,10 @@
     "SUBsr": "SUB_sr",
     "SUBpre1": "SUB_pre_L1",
     "SUBpre2": "SUB_pre_L2",
-    "SUBpre3": "SUB_pre_L3"
+    "SUBpre3": "SUB_pre_L3",
+    "SUBpara1": "SUB_para_L1",
+    "SUBpara2": "SUB_para_L2",
+    "SUBpara3": "SUB_para_L3"
 },
 
 "roi_dictionary_regex_true":
@@ -311,6 +314,7 @@
         "STRv",
         "SUB",
         "SUBpre",
+        "subpara",
         "TH",
         "dLGN",
         "OT"
